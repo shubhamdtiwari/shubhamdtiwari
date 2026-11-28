@@ -12,28 +12,24 @@
 
 ## ⚡ About Me
 
+I am a Computer Science student who loves exploring technology and building things that are useful. I have explored both frontend and backend which sparked my curiosity to learn more about how technology works and what I can create with it. I love to code things.
+
 > *"Code is like humor. When you have to explain it, it’s bad."*
-
-I am a passionate developer based in **Bhopal**. I love building tools that make life easier.
-- 🔭 I’m currently working on **Java Full Stack Projects**
-- 🌱 I’m currently learning **Backend Technology**
-- 👯 I’m looking to collaborate on **Open Source Projects**
-- 💬 Ask me about **React, JavaScript and Java Full Stack**
-
-###  **Programming Languages**  
--  **C** – Strong foundation in structured programming & problem-solving
--  **JavaScript** - Strong fundamentals in Closures, OOPS and Asynchronous JavaScript: Promises, Async/Await and AJAX
--  **Java** – OOP, DSA, Java SE & beyond  
-
-### 🌐 **Web Development**  
-- 🎨 **HTML & CSS** – Crafting visually appealing & responsive UIs.
-- 🖥 **JavaScript** – Adding interactivity to web applications.
-- ⚛️ **React** - Building dynamic and interactive use interfaces(UIs).
+---
 
 ### 🛠 **Technologies & Tools**  
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)  
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)  
+
+  ### Languages:
+|  C | C++ | JS | Java |
+|----------|----------|----------|----------|
+| <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C"  alt="C" width="55" height="55"/> |  <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="C++"  alt="C++" width="55" height="55"/> |  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="55" height="55"/> |  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="Java" alt="PhP" width="55" height="55"/>|
+
+### OS: 
+
+| Linux | Ubuntu | 
+|----------|----------|
+| <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="55" height="55"/> | <img src="https://github.com/devicons/devicon/blob/master/icons/ubuntu/ubuntu-original.svg" title="Ubuntu" alt="Ubuntu" width="55" height="55"/> | 
+
 
 ### 🚀 **Currently Exploring**  
 - **Full-Stack Web Development** (Java-based frameworks)
